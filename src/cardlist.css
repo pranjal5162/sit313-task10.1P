@@ -1,0 +1,12 @@
+.row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 20px;
+    padding: 20px;
+}
+.heading {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 2em;
+}
